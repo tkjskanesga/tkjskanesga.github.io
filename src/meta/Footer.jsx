@@ -56,7 +56,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://tkjskanesga.mintlify.site"
+                  href="https://docs.tkjskanesga.my.id"
                   target="_blank"
                   rel="noreferrer"
                   className="px-3 py-1 rounded-full transition-colors inline-flex items-center gap-2"
